@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas2_20240140189_Bimo Fadhlurrahman_Barca</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* CSS INTERNAL: Digunakan untuk memberikan gaya khusus pada elemen di halaman ini saja */
+        
+        .header-bg {
+            /* Mengatur latar belakang header dengan warna Merah Maroon khas Barcelona */
+            background-color: #a50044; 
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            /* Mewarnai teks heading dengan warna Emas */
+            color: #edbb00; 
+            text-transform: uppercase; /* Mengubah semua huruf menjadi kapital */
+            letter-spacing: 2px;       /* Mengatur jarak antar huruf agar lebih renggang/elegan */
+            text-shadow: 2px 2px #000; /* Memberikan efek bayangan hitam pada teks agar lebih terbaca */
+        }
+
+        .main-content {
+            padding: 30px; /* Memberikan ruang antara konten teks dengan tepi kartu */
+            color: #333;   /* Warna abu-abu gelap untuk teks utama agar nyaman dibaca */
+        }
+
+        .logo-box {
+            text-align: center;
+            margin: 20px 0;
+            border: 2px dashed #a50044; /* Border putus-putus dengan warna maroon */
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .logo-img {
+            width: 180px;      /* Mengatur lebar gambar logo secara statis */
+            height: auto;      /* Menjaga proporsi gambar agar tidak gepeng */
+            transition: transform 0.5s; /* Memberikan efek transisi halus selama 0.5 detik */
+        }
+
+        /* EFEK INTERAKTIF: Mengatur perubahan gaya saat kursor berada di atas logo */
+        .logo-img:hover {
+            transform: scale(1.1) rotate(5deg); /* Logo membesar 10% dan berputar 5 derajat */
+        }
+
+        .desc-text {
+            font-style: italic; /* Membuat teks deskripsi gambar menjadi miring (sesuai ketentuan) */
+            font-size: 14px;
+            color: #555;
+            margin-top: 10px;
+            display: block;      /* Memastikan deskripsi berada di baris baru di bawah logo */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-barca">
+        
+        <div class="header-bg">
+            <h1>FC BARCELONA</h1>
+        </div>
+
+        <div class="main-content">
+            <p style="text-indent: 40px; line-height: 1.6; text-align: justify;">
+                Futbol Club Barcelona, yang juga dikenal sebagai Barça, adalah klub sepak bola profesional terbaik di dunia
+                yang berbasis di Barcelona, Catalonia, Spanyol. Klub ini didirikan pada tahun 1899 dan 
+                telah menjadi simbol budaya Catalan dengan moto <b>"Més que un club"</b> (Lebih dari sekadar klub).
+            </p>
+            
+            <br>
+            
+            <p style="text-indent: 40px; line-height: 1.6; text-align: justify;">
+                FC Barcelona telah memenangkan banyak gelar domestik dan internasional, termasuk 26 gelar La Liga,
+                31 Copa del Rey, dan 5 Liga Champions UEFA. Klub ini terkenal dengan gaya bermain menyerang yang indah
+                dan akademi muda yang menghasilkan banyak pemain berbakat seperti Lionel Messi, Xavi Hernandez, dan Andres Iniesta.
+            </p>
+
+            <div class="logo-box">
+                <img src="OIP.webp" alt="Logo FC Barcelona" class="logo-img">
+                
+                <span class="desc-text">Gambar 1: Logo resmi FC Barcelona yang melambangkan identitas kota dan semangat olahraga.</span>
+            </div>
+
+            <div style="margin-top: 30px; background: #edbb00; padding: 15px; border-radius: 5px; text-align: center; border: 2px solid #a50044;">
+                <p style="color: #a50044; font-weight: bold; margin: 0;">Nama: Bimo Fadhlurrahman | NIM: 20240140189</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

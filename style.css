@@ -1,0 +1,32 @@
+/* CSS EKSTERNAL: Mengatur struktur layout dan skema warna dasar aplikasi web */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Memastikan ukuran elemen tetap stabil meski diberi padding/border */
+}
+
+body {
+    /* Menggunakan warna Biru Resmi Barcelona sebagai latar belakang seluruh halaman */
+    background-color: #004d98; 
+    font-family: 'Verdana', sans-serif; /* Menggunakan font Verdana agar tampilan teks lebih modern */
+    display: flex;
+    justify-content: center; /* Memposisikan konten di tengah secara horizontal */
+    align-items: center;     /* Memposisikan konten di tengah secara vertikal */
+    min-height: 100vh;       /* Memastikan tinggi body mengikuti tinggi layar penuh */
+    padding: 40px;
+}
+
+.card-barca {
+    background-color: #ffffff; /* Warna putih untuk area konten agar teks mudah dibaca */
+    width: 100%;
+    max-width: 700px;          /* Batas lebar maksimal agar kartu tidak terlalu lebar di layar besar */
+    border-radius: 15px;       /* Membuat sudut kartu tidak tajam/melengkung */
+    overflow: hidden;          /* Memastikan konten di dalam tidak keluar dari sudut lengkung */
+    
+    /* Memberikan garis tepi (border) warna Emas tebal sebagai ciri khas klub */
+    border: 5px solid #edbb00; 
+    
+    /* Memberikan bayangan agar kartu terlihat mengapung di atas latar belakang biru */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
